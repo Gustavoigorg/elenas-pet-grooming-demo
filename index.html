@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elena's Pet Grooming in Cedar Park, Texas</title>
+<meta name="description" content="Calm one on one grooming for small dogs up to 40 lb and cats at Elena's home studio in Cedar Park, Texas. Serving North Austin and Cedar Park. Book online.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#fffef8; --sage:#e8efe1; --sage2:#dbe7d2; --pine:#274434; --pine2:#1d3528;
+  --moss:#5c7f68; --apricot:#e9a26b; --apricot-soft:#f7e3cf; --ink:#2b332c; --muted:#5d6a5f;
+  --line:#cbd8c2; --radius:22px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Public Sans",system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--apricot);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+h1,h2,h3{font-family:"Newsreader",Georgia,serif;font-weight:500;line-height:1.08;color:var(--pine2);margin:0}
+.hand{font-family:"Caveat",cursive;color:var(--moss)}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(255,254,248,.94);backdrop-filter:blur(8px);border-bottom:1px dashed var(--line)}
+.bar{display:flex;align-items:center;gap:22px;padding:13px 0}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none;margin-right:auto}
+.logo .mark{width:42px;height:42px;flex:0 0 42px;background:var(--sage);border:1.5px solid var(--line);border-radius:50% 50% 50% 12px;display:grid;place-items:center;color:var(--pine)}
+.logo b{font-family:"Newsreader",serif;font-size:1.28rem;font-weight:600;color:var(--pine2);display:block;line-height:1.05}
+.logo small{color:var(--muted);font-size:.82rem}
+nav{display:flex;gap:24px;font-size:.95rem;font-weight:500}
+nav a{text-decoration:none;color:var(--pine)}
+nav a:hover{text-decoration:underline;text-underline-offset:4px}
+.phone{font-weight:600;text-decoration:none;color:var(--pine);white-space:nowrap}
+.btn{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:9px;background:var(--pine);color:#fff;text-decoration:none;font-weight:600;
+  padding:13px 24px;border-radius:999px;border:1.5px solid var(--pine);transition:transform .18s ease,background .18s ease;cursor:pointer;font-size:1rem}
+.btn:hover{background:var(--pine2);transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--pine)}
+.btn.ghost:hover{background:var(--sage)}
+.btn.small{padding:10px 19px;font-size:.94rem}
+/* hero */
+.hero{position:relative;overflow:hidden;background:
+  radial-gradient(circle at 88% 8%,rgba(233,162,107,.20),transparent 34%),
+  radial-gradient(circle at 4% 92%,rgba(92,127,104,.16),transparent 36%),var(--paper)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding:64px 0 78px}
+.rating{display:inline-flex;align-items:center;gap:9px;background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:7px 15px 7px 11px;font-size:.92rem;font-weight:600;color:var(--pine)}
+.stars{color:#d9832e;letter-spacing:2px;font-size:.92rem}
+h1{font-size:clamp(2.7rem,5.6vw,4.5rem);margin:24px 0 20px;letter-spacing:-.01em}
+h1 .hand{font-size:1.14em;font-weight:700}
+.lede{font-size:1.16rem;color:#435146;max-width:34rem;margin:0 0 30px}
+.lede strong{color:var(--pine2)}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.hero-note{margin-top:20px;color:var(--muted);font-size:.95rem}
+.hero-note .hand{font-size:1.35rem;margin-right:6px}
+.hero-photo{position:relative;justify-self:end;width:min(480px,100%)}
+.arch{border-radius:240px 240px 26px 26px;overflow:hidden;border:6px solid #fff;box-shadow:0 24px 50px rgba(39,68,52,.20);transform:rotate(1.2deg)}
+.arch img{width:100%;height:560px;object-fit:cover;object-position:68% 50%}
+.tape{position:absolute;top:-14px;left:50%;transform:translateX(-50%) rotate(-3deg);width:128px;height:34px;background:rgba(247,227,207,.88);
+  border-left:2px dashed rgba(180,130,80,.35);border-right:2px dashed rgba(180,130,80,.35);z-index:3}
+.polaroid{position:absolute;left:-72px;bottom:-34px;width:196px;background:#fff;padding:9px 9px 8px;box-shadow:0 16px 34px rgba(39,68,52,.22);transform:rotate(-5deg);z-index:2}
+.polaroid img{width:100%;height:150px;object-fit:cover;object-position:50% 32%}
+.polaroid figcaption{font-family:"Caveat",cursive;font-size:1.28rem;color:var(--pine);text-align:center;line-height:1.15;padding-top:5px}
+.badge{position:absolute;right:-16px;top:118px;background:var(--apricot-soft);border:1.5px dashed #cf9464;color:#7a4a22;
+  font-family:"Caveat",cursive;font-size:1.42rem;font-weight:700;line-height:1.1;padding:12px 16px;border-radius:16px;transform:rotate(4deg);box-shadow:0 10px 22px rgba(122,74,34,.16);z-index:3;text-align:center}
+/* facts strip */
+.facts{background:var(--sage);border-top:1px dashed var(--line);border-bottom:1px dashed var(--line)}
+.facts ul{list-style:none;margin:0;padding:20px 0;display:flex;flex-wrap:wrap;gap:14px 38px;justify-content:center;font-weight:600;color:var(--pine);font-size:.98rem}
+.facts li{display:flex;align-items:center;gap:9px}
+.paw{color:var(--moss);flex:0 0 auto}
+/* sections */
+section{padding:84px 0}
+.sec-head{max-width:42rem;margin-bottom:42px}
+.sec-head .hand{font-size:1.7rem;font-weight:700;display:block;margin-bottom:4px}
+h2{font-size:clamp(2.1rem,4vw,3.1rem);margin-bottom:14px}
+.sec-head p{color:var(--muted);font-size:1.08rem;margin:0}
+/* picker */
+.picker{display:grid;grid-template-columns:.92fr 1.08fr;gap:0;background:#fff;border:1.5px solid var(--line);border-radius:30px;overflow:hidden;box-shadow:0 18px 44px rgba(39,68,52,.10)}
+.picker-controls{padding:40px 40px 44px;background:linear-gradient(180deg,#fff,var(--sage) 160%)}
+.picker-controls h3{font-size:1.55rem;margin-bottom:8px}
+.picker-controls>p{color:var(--muted);margin:0 0 26px}
+.q{font-weight:700;color:var(--pine);margin:30px 0 11px}
+.q:first-of-type{margin-top:0}
+.choices{display:flex;flex-wrap:wrap;gap:10px}
+.choice{font:inherit;font-weight:600;color:var(--pine);background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:11px 19px;cursor:pointer;transition:all .15s ease}
+.choice:hover{border-color:var(--moss);transform:translateY(-1px)}
+.choice[aria-pressed="true"]{background:var(--pine);border-color:var(--pine);color:#fff}
+.choice.big{padding:14px 26px;font-size:1.05rem;display:inline-flex;gap:9px;align-items:center}
+.result{position:relative;min-height:560px}
+.result img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .35s ease}
+.result-card{position:absolute;left:26px;right:26px;bottom:26px;background:rgba(255,254,248,.97);border-radius:22px;padding:26px 28px 28px;box-shadow:0 16px 36px rgba(29,53,40,.24)}
+.result-card h3{font-size:1.7rem;margin-bottom:7px}
+.result-card p{margin:0 0 13px;color:#435146}
+.result-card ul{margin:0 0 20px;padding:0;list-style:none;display:grid;gap:7px}
+.result-card li{display:flex;gap:10px;align-items:flex-start}
+.result-card li .paw{margin-top:5px}
+.result-card .btn{width:100%}
+/* studio */
+.studio{background:var(--sage)}
+.studio-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.studio-photo{position:relative}
+.studio-photo .main{border-radius:26px 120px 26px 26px;overflow:hidden;border:6px solid #fff;box-shadow:0 20px 42px rgba(39,68,52,.18);transform:rotate(-1.4deg)}
+.studio-photo .main img{width:100%;height:520px;object-fit:cover;object-position:50% 42%}
+.studio-photo .hand-note{position:absolute;right:6px;bottom:-26px;background:#fff;padding:10px 18px;border-radius:14px;box-shadow:0 12px 26px rgba(39,68,52,.18);
+  font-family:"Caveat",cursive;font-size:1.5rem;font-weight:700;color:var(--pine);transform:rotate(2.5deg)}
+.menu{list-style:none;margin:8px 0 0;padding:0}
+.menu li{padding:19px 2px;border-bottom:1.5px dashed var(--line)}
+.menu li:first-child{padding-top:2px}
+.menu b{font-family:"Newsreader",serif;font-size:1.32rem;font-weight:600;color:var(--pine2);display:block;margin-bottom:3px}
+.menu span{color:#4c5a4f}
+/* visit */
+.visit-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:start}
+.steps{list-style:none;margin:0;padding:0;position:relative}
+.steps::before{content:"";position:absolute;left:17px;top:14px;bottom:14px;border-left:2px dashed var(--line)}
+.steps li{position:relative;padding:0 0 34px 62px}
+.steps li:last-child{padding-bottom:0}
+.steps .dot{position:absolute;left:0;top:2px;width:36px;height:36px;border-radius:50%;background:var(--apricot-soft);border:1.5px dashed #cf9464;display:grid;place-items:center;color:#9a5c27}
+.steps b{font-family:"Newsreader",serif;font-size:1.35rem;font-weight:600;color:var(--pine2);display:block;margin-bottom:4px}
+.steps p{margin:0;color:#4c5a4f;max-width:30rem}
+.note-card{background:#fff;border:1.5px solid var(--line);border-radius:26px;padding:36px;box-shadow:0 16px 38px rgba(39,68,52,.10);transform:rotate(.6deg);position:relative}
+.note-card::before{content:"";position:absolute;top:-15px;left:38px;width:104px;height:30px;background:rgba(247,227,207,.9);transform:rotate(-4deg);
+  border-left:2px dashed rgba(180,130,80,.35);border-right:2px dashed rgba(180,130,80,.35)}
+.note-card .hand{font-size:1.85rem;font-weight:700}
+.note-card p{color:#435146}
+.hours{width:100%;border-collapse:collapse;margin:20px 0 6px}
+.hours td{padding:11px 0;border-bottom:1.5px dashed var(--line)}
+.hours td:last-child{text-align:right;font-weight:700;color:var(--pine);white-space:nowrap}
+.contact-lines{margin:18px 0 24px;display:grid;gap:9px}
+.contact-lines a{font-weight:600;color:var(--pine);text-decoration:none}
+.contact-lines a:hover{text-decoration:underline;text-underline-offset:4px}
+.note-card .btn{width:100%}
+.small-note{font-size:.9rem;color:var(--muted);text-align:center;margin:13px 0 0}
+/* closing */
+.closing{background:var(--pine);color:#eef4ea;text-align:center;padding:78px 0 86px;position:relative;overflow:hidden}
+.closing h2{color:#fff;max-width:38rem;margin:0 auto 16px}
+.closing p{max-width:34rem;margin:0 auto 32px;color:#cfe0cf;font-size:1.08rem}
+.closing .hand{color:var(--apricot);font-size:1.9rem;font-weight:700;display:block;margin-bottom:8px}
+.closing .btn{background:var(--apricot);border-color:var(--apricot);color:#3d2410}
+.closing .btn:hover{background:#f2b183}
+.closing .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.closing .cta-row{justify-content:center}
+footer{background:var(--pine2);color:#b9cbb8;padding:28px 0;font-size:.93rem}
+.foot{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-between}
+footer a{color:#e6f0e3;text-decoration:none}
+.sticky-book{display:none}
+@media (max-width:980px){
+  nav{display:none}
+  .hero-grid,.picker,.studio-grid,.visit-grid{grid-template-columns:1fr}
+  .hero-grid{padding:44px 0 92px;gap:64px}
+  .hero-photo{justify-self:center}
+  .arch img{height:480px}
+  .polaroid{left:-8px}
+  .badge{right:-4px}
+  section{padding:64px 0}
+  .result{min-height:620px}
+  .studio-grid{gap:74px}
+  .visit-grid{gap:52px}
+}
+@media (max-width:620px){
+  .phone{display:none}
+  .logo small{display:none}
+  .bar{gap:12px}
+  .btn.small{padding:10px 16px}
+  h1{font-size:2.65rem}
+  .arch img{height:420px}
+  .polaroid{width:156px;bottom:-44px}
+  .polaroid img{height:116px}
+  .badge{top:auto;bottom:118px;font-size:1.25rem;padding:9px 13px}
+  .picker-controls{padding:30px 24px 34px}
+  .result{min-height:660px}
+  .result-card{left:16px;right:16px;bottom:16px;padding:22px}
+  .studio-photo .main img{height:400px}
+  .note-card{padding:30px 24px}
+  .cta-row .btn{flex:1;padding-left:14px;padding-right:14px;font-size:.95rem}
+  .logo b{font-size:1.08rem}
+  body{padding-bottom:74px}
+  .sticky-book{display:flex;position:fixed;left:14px;right:14px;bottom:14px;z-index:60;box-shadow:0 14px 30px rgba(29,53,40,.35)}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none!important}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="Elena's Pet Grooming, back to top">
+      <span class="mark" aria-hidden="true">
+        <svg width="23" height="23" viewBox="0 0 24 24" fill="currentColor"><ellipse cx="12" cy="15.5" rx="4.6" ry="3.8"/><ellipse cx="4.8" cy="10.5" rx="2" ry="2.7" transform="rotate(-18 4.8 10.5)"/><ellipse cx="8.6" cy="6.6" rx="2.1" ry="2.9" transform="rotate(-6 8.6 6.6)"/><ellipse cx="15.4" cy="6.6" rx="2.1" ry="2.9" transform="rotate(6 15.4 6.6)"/><ellipse cx="19.2" cy="10.5" rx="2" ry="2.7" transform="rotate(18 19.2 10.5)"/></svg>
+      </span>
+      <span><b>Elena's Pet Grooming</b><small>Cedar Park, Texas</small></span>
+    </a>
+    <nav aria-label="Page sections">
+      <a href="#who">Who she grooms</a>
+      <a href="#studio">The studio</a>
+      <a href="#visit">Your visit</a>
+      <a href="#hours">Hours</a>
+    </nav>
+    <a class="phone" href="tel:+19545156696">954-515-6696</a>
+    <a class="btn small" href="https://crm.pawfinity.com/elenas-pet-grooming/online-booking/" target="_blank" rel="noopener">Book appointment</a>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="rating"><span class="stars" aria-hidden="true">★★★★★</span> Rated 4.9 by local pet parents</span>
+        <h1>A quieter groom, one pet at a time.</h1>
+        <p class="lede">Elena grooms <strong>small dogs up to 40 lb and cats</strong> in her calm home studio in Cedar Park. No cages, no crowded salon floor, no waiting around with a room full of strangers. Just your pet, Elena, and the time the groom actually takes.</p>
+        <div class="cta-row">
+          <a class="btn" href="https://crm.pawfinity.com/elenas-pet-grooming/online-booking/" target="_blank" rel="noopener">Book appointment</a>
+          <a class="btn ghost" href="sms:+19545156696">Text Elena</a>
+        </div>
+        <p class="hero-note"><span class="hand">Serving</span> North Austin and Cedar Park, by appointment.</p>
+      </div>
+      <div class="hero-photo">
+        <div class="tape" aria-hidden="true"></div>
+        <div class="arch">
+          <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&w=1000&q=80" alt="A dog enjoying a gentle bath during a grooming appointment">
+        </div>
+        <p class="badge">no cages,<br>ever</p>
+        <figure class="polaroid">
+          <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=600&q=80" alt="A black and white cat looking calmly at the camera">
+          <figcaption>cats welcome too</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+
+  <div class="facts">
+    <div class="wrap">
+      <ul>
+        <li><svg class="paw" width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><ellipse cx="12" cy="15.5" rx="4.6" ry="3.8"/><ellipse cx="4.8" cy="10.5" rx="2" ry="2.7"/><ellipse cx="8.6" cy="6.6" rx="2.1" ry="2.9"/><ellipse cx="15.4" cy="6.6" rx="2.1" ry="2.9"/><ellipse cx="19.2" cy="10.5" rx="2" ry="2.7"/></svg>One on one appointments</li>
+        <li><svg class="paw" width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><ellipse cx="12" cy="15.5" rx="4.6" ry="3.8"/><ellipse cx="4.8" cy="10.5" rx="2" ry="2.7"/><ellipse cx="8.6" cy="6.6" rx="2.1" ry="2.9"/><ellipse cx="15.4" cy="6.6" rx="2.1" ry="2.9"/><ellipse cx="19.2" cy="10.5" rx="2" ry="2.7"/></svg>Small dogs up to 40 lb</li>
+        <li><svg class="paw" width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><ellipse cx="12" cy="15.5" rx="4.6" ry="3.8"/><ellipse cx="4.8" cy="10.5" rx="2" ry="2.7"/><ellipse cx="8.6" cy="6.6" rx="2.1" ry="2.9"/><ellipse cx="15.4" cy="6.6" rx="2.1" ry="2.9"/><ellipse cx="19.2" cy="10.5" rx="2" ry="2.7"/></svg>Cats groomed here too</li>
+        <li><svg class="paw" width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><ellipse cx="12" cy="15.5" rx="4.6" ry="3.8"/><ellipse cx="4.8" cy="10.5" rx="2" ry="2.7"/><ellipse cx="8.6" cy="6.6" rx="2.1" ry="2.9"/><ellipse cx="15.4" cy="6.6" rx="2.1" ry="2.9"/><ellipse cx="19.2" cy="10.5" rx="2" ry="2.7"/></svg>Premium hypoallergenic products</li>
+      </ul>
+    </div>
+  </div>
+
+  <section id="who">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="hand">tell Elena who is coming</span>
+        <h2>Who is getting groomed?</h2>
+        <p>Pick your pet and their size. You will see what a visit looks like for them, then book the real appointment online.</p>
+      </div>
+
+      <div class="picker">
+        <div class="picker-controls">
+          <h3>Start with your pet</h3>
+          <p>Elena keeps the studio small on purpose, so every appointment fits the pet in front of her.</p>
+
+          <p class="q" id="q-pet">Dog or cat?</p>
+          <div class="choices" role="group" aria-labelledby="q-pet">
+            <button type="button" class="choice big" data-pet="dog" aria-pressed="true">Dog</button>
+            <button type="button" class="choice big" data-pet="cat" aria-pressed="false">Cat</button>
+          </div>
+
+          <p class="q" id="q-size">About how much do they weigh?</p>
+          <div class="choices" role="group" aria-labelledby="q-size" id="size-choices"></div>
+
+          <p class="q">Nervous, senior, or first groom?</p>
+          <p style="margin:0;color:var(--muted)">That is exactly who a quiet home studio helps most. Mention it when you book, or text Elena first at <a href="sms:+19545156696" style="font-weight:600;color:var(--pine)">954-515-6696</a> and tell her what your pet needs.</p>
+        </div>
+
+        <div class="result" aria-live="polite">
+          <img id="result-img" src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=1100&q=80" alt="A happy small dog after grooming">
+          <div class="result-card">
+            <h3 id="result-title">A small dog groom with Elena</h3>
+            <p id="result-text"></p>
+            <ul id="result-list"></ul>
+            <a class="btn" id="result-cta" href="https://crm.pawfinity.com/elenas-pet-grooming/online-booking/" target="_blank" rel="noopener">Book appointment</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="studio" id="studio">
+    <div class="wrap studio-grid">
+      <div class="studio-photo">
+        <div class="main">
+          <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=1100&q=80" alt="Two small dogs running happily outdoors">
+        </div>
+        <p class="hand-note">home fresh, happy, and done</p>
+      </div>
+      <div>
+        <span class="hand" style="font-size:1.7rem;font-weight:700;display:block;margin-bottom:4px">inside the home studio</span>
+        <h2>Not a salon. A calm little studio at home.</h2>
+        <p style="color:#4c5a4f;font-size:1.08rem">Big salons can be loud, busy, and full of waiting. Elena built the opposite in Cedar Park, and she is the groomer for every appointment from start to finish.</p>
+        <ul class="menu">
+          <li><b>One pet at a time</b><span>Your dog or cat gets Elena's full attention. No assembly line, no handing off to whoever is free.</span></li>
+          <li><b>No cages</b><span>Pets are not parked in a cage waiting their turn. They come in, get groomed, and go home.</span></li>
+          <li><b>Gentle on skin and coats</b><span>Premium hypoallergenic products, chosen for sensitive skin and for coats that need a softer touch.</span></li>
+          <li><b>Sized for small pets</b><span>Small dogs up to 40 lb and cats, in a space that does not overwhelm them.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit">
+    <div class="wrap visit-grid">
+      <div>
+        <div class="sec-head">
+          <span class="hand">how it works</span>
+          <h2>Book online, then just show up.</h2>
+          <p>Appointments keep the studio quiet, so please book ahead rather than dropping in.</p>
+        </div>
+        <ol class="steps">
+          <li>
+            <span class="dot" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><ellipse cx="12" cy="15.5" rx="4.6" ry="3.8"/><ellipse cx="4.8" cy="10.5" rx="2" ry="2.7"/><ellipse cx="8.6" cy="6.6" rx="2.1" ry="2.9"/><ellipse cx="15.4" cy="6.6" rx="2.1" ry="2.9"/><ellipse cx="19.2" cy="10.5" rx="2" ry="2.7"/></svg></span>
+            <b>Pick a time that suits you</b>
+            <p>Use the online booking page to choose your appointment. Weekdays and weekends are both available.</p>
+          </li>
+          <li>
+            <span class="dot" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><ellipse cx="12" cy="15.5" rx="4.6" ry="3.8"/><ellipse cx="4.8" cy="10.5" rx="2" ry="2.7"/><ellipse cx="8.6" cy="6.6" rx="2.1" ry="2.9"/><ellipse cx="15.4" cy="6.6" rx="2.1" ry="2.9"/><ellipse cx="19.2" cy="10.5" rx="2" ry="2.7"/></svg></span>
+            <b>Bring your pet to Cedar Park</b>
+            <p>Elena's home studio serves Cedar Park and North Austin. Tell her about sensitive skin, mats, or nerves when you arrive.</p>
+          </li>
+          <li>
+            <span class="dot" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><ellipse cx="12" cy="15.5" rx="4.6" ry="3.8"/><ellipse cx="4.8" cy="10.5" rx="2" ry="2.7"/><ellipse cx="8.6" cy="6.6" rx="2.1" ry="2.9"/><ellipse cx="15.4" cy="6.6" rx="2.1" ry="2.9"/><ellipse cx="19.2" cy="10.5" rx="2" ry="2.7"/></svg></span>
+            <b>Pick up a calm, clean pet</b>
+            <p>Because there is no cage waiting and no crowd, most pets leave relaxed instead of wound up.</p>
+          </li>
+        </ol>
+      </div>
+
+      <aside class="note-card" id="hours">
+        <span class="hand">Elena's hours</span>
+        <p>By appointment in Cedar Park, Texas. Questions before you book? Call or text, Elena answers herself.</p>
+        <table class="hours">
+          <tr><td>Monday to Friday</td><td>9am to 5pm</td></tr>
+          <tr><td>Saturday and Sunday</td><td>11am to 5pm</td></tr>
+        </table>
+        <div class="contact-lines">
+          <span>Call or text <a href="tel:+19545156696">954-515-6696</a></span>
+          <span>Email <a href="mailto:elenapetgrooming@gmail.com">elenapetgrooming@gmail.com</a></span>
+          <span>Studio in Cedar Park, serving North Austin too</span>
+        </div>
+        <a class="btn" href="https://crm.pawfinity.com/elenas-pet-grooming/online-booking/" target="_blank" rel="noopener">Book appointment</a>
+        <p class="small-note">Online booking opens Elena's Pawfinity page.</p>
+      </aside>
+    </div>
+  </section>
+
+  <div class="closing">
+    <div class="wrap">
+      <span class="hand">ready when they are</span>
+      <h2>Give your small dog or cat a groom that does not feel like a chore.</h2>
+      <p>One pet at a time, no cages, and premium hypoallergenic products in a quiet Cedar Park home studio.</p>
+      <div class="cta-row">
+        <a class="btn" href="https://crm.pawfinity.com/elenas-pet-grooming/online-booking/" target="_blank" rel="noopener">Book appointment</a>
+        <a class="btn ghost" href="sms:+19545156696">Text 954-515-6696</a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>Elena's Pet Grooming, Cedar Park, Texas</span>
+    <span><a href="tel:+19545156696">954-515-6696</a> &nbsp; <a href="mailto:elenapetgrooming@gmail.com">elenapetgrooming@gmail.com</a></span>
+  </div>
+</footer>
+
+<a class="btn sticky-book" href="https://crm.pawfinity.com/elenas-pet-grooming/online-booking/" target="_blank" rel="noopener">Book appointment</a>
+
+<script>
+const BOOKING = "https://crm.pawfinity.com/elenas-pet-grooming/online-booking/";
+const paw = '<svg class="paw" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><ellipse cx="12" cy="15.5" rx="4.6" ry="3.8"/><ellipse cx="4.8" cy="10.5" rx="2" ry="2.7"/><ellipse cx="8.6" cy="6.6" rx="2.1" ry="2.9"/><ellipse cx="15.4" cy="6.6" rx="2.1" ry="2.9"/><ellipse cx="19.2" cy="10.5" rx="2" ry="2.7"/></svg>';
+
+const DATA = {
+  dog: {
+    sizes: [
+      {id:"tiny", label:"Under 15 lb"},
+      {id:"small", label:"15 to 40 lb"},
+      {id:"big", label:"Over 40 lb"}
+    ],
+    results: {
+      tiny: {
+        title: "For a tiny dog, gentle and unhurried",
+        text: "Little dogs can feel lost in a busy salon. Here yours is the only pet in the studio, so Elena can work at their pace.",
+        list: ["One on one with Elena the whole visit","No cage waiting before or after","Premium hypoallergenic products for delicate skin"],
+        img: "https://images.unsplash.com/photo-1537151625747-768eb6cf92b2?auto=format&fit=crop&w=1100&q=80",
+        alt: "A small corgi puppy sitting and looking at the camera",
+        cta: "Book appointment", href: BOOKING
+      },
+      small: {
+        title: "For a small dog up to 40 lb",
+        text: "This is Elena's sweet spot. A calm home studio, a groomer who knows your dog by name, and no salon chaos around them.",
+        list: ["One on one with Elena the whole visit","No cages and no crowded waiting area","Premium hypoallergenic products, kind to skin and coat"],
+        img: "https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=1100&q=80",
+        alt: "A happy small dog smiling at the camera",
+        cta: "Book appointment", href: BOOKING
+      },
+      big: {
+        title: "Over 40 lb? Text Elena first",
+        text: "Elena keeps her home studio set up for small dogs up to 40 lb and cats, so a bigger dog may not be the right fit. Text her and ask before booking.",
+        list: ["Studio is sized for dogs up to 40 lb","Cats of all sizes are welcome","Elena will tell you honestly if she can help"],
+        img: "https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&w=1100&q=80",
+        alt: "A dog enjoying a gentle bath during a grooming appointment",
+        cta: "Text Elena to ask", href: "sms:+19545156696"
+      }
+    }
+  },
+  cat: {
+    sizes: [
+      {id:"tiny", label:"Under 10 lb"},
+      {id:"small", label:"10 to 15 lb"},
+      {id:"big", label:"Over 15 lb"}
+    ],
+    results: {
+      tiny: {
+        title: "For a small cat, quiet matters most",
+        text: "Cats do not need barking dogs and a busy floor around them. Elena grooms cats one at a time in her calm Cedar Park studio.",
+        list: ["No dogs being groomed alongside your cat","No cage waiting before or after","Premium hypoallergenic products, gentle on skin"],
+        img: "https://images.unsplash.com/photo-1592194996308-7b43878e84a6?auto=format&fit=crop&w=1100&q=80",
+        alt: "A small kitten reaching up with one paw",
+        cta: "Book appointment", href: BOOKING
+      },
+      small: {
+        title: "For most cats, a calmer groom",
+        text: "Elena is the groomer for the whole appointment, so your cat sees one familiar person in a quiet home studio instead of a salon full of strangers.",
+        list: ["One on one with Elena the whole visit","No cages and no crowded waiting area","Premium hypoallergenic products, kind to skin and coat"],
+        img: "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=1100&q=80",
+        alt: "A black and white cat looking calmly at the camera",
+        cta: "Book appointment", href: BOOKING
+      },
+      big: {
+        title: "For a bigger cat, patience included",
+        text: "A larger cat or a long coat just needs a groomer who is not rushing to the next pet. That is the whole point of booking one at a time.",
+        list: ["Unhurried, one on one appointment","No cage waiting before or after","Mention coat and temperament when you book"],
+        img: "https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&fit=crop&w=1100&q=80",
+        alt: "A fluffy orange cat resting at home",
+        cta: "Book appointment", href: BOOKING
+      }
+    }
+  }
+};
+
+let pet = "dog";
+let size = "small";
+const sizeWrap = document.getElementById("size-choices");
+
+function renderSizes(){
+  sizeWrap.innerHTML = "";
+  DATA[pet].sizes.forEach(s => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "choice";
+    b.textContent = s.label;
+    b.setAttribute("aria-pressed", String(s.id === size));
+    b.addEventListener("click", () => { size = s.id; render(); });
+    sizeWrap.appendChild(b);
+  });
+}
+function render(){
+  document.querySelectorAll("[data-pet]").forEach(b =>
+    b.setAttribute("aria-pressed", String(b.dataset.pet === pet)));
+  renderSizes();
+  const r = DATA[pet].results[size];
+  const img = document.getElementById("result-img");
+  if (!img.src.includes(r.img.split("?")[0])) {
+    img.style.opacity = "0.25";
+    const next = new Image();
+    next.onload = () => { img.src = r.img; img.alt = r.alt; img.style.opacity = "1"; };
+    next.onerror = () => { img.style.opacity = "1"; };
+    next.src = r.img;
+  } else {
+    img.alt = r.alt;
+  }
+  document.getElementById("result-title").textContent = r.title;
+  document.getElementById("result-text").textContent = r.text;
+  document.getElementById("result-list").innerHTML =
+    r.list.map(item => "<li>" + paw + "<span>" + item + "</span></li>").join("");
+  const cta = document.getElementById("result-cta");
+  cta.textContent = r.cta;
+  cta.href = r.href;
+  if (r.href.startsWith("http")) { cta.target = "_blank"; cta.rel = "noopener"; }
+  else { cta.removeAttribute("target"); cta.removeAttribute("rel"); }
+}
+document.querySelectorAll("[data-pet]").forEach(b =>
+  b.addEventListener("click", () => { pet = b.dataset.pet; render(); }));
+render();
+</script>
+</body>
+</html>
